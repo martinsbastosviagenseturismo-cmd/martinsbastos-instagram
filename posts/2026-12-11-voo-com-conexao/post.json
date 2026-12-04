@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Voo com <em>conexão?</em>", "subtitle": "5 dicas para não perder<br>o próximo embarque."},
+ {"kind": "tip", "n": "1", "title": "Tudo na <span class='hl'>mesma reserva</span>", "text": "Quando os voos estão no mesmo bilhete, a companhia cuida da sua remarcação se um atraso fizer você perder a conexão.", "page": "01 / 05", "extra": "passagens compradas separadas não têm essa proteção."},
+ {"kind": "tip", "n": "2", "title": "Tempo de folga", "text": "Conexão muito curta é risco. Em alta temporada e em voos internacionais, prefira um intervalo mais confortável.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "De olho no <span class='hl'>portão</span>", "text": "O portão pode mudar. Ao desembarcar, confira o painel do aeroporto ou o app da companhia antes de seguir.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "E a mala?", "text": "Pergunte no check-in se a bagagem vai direto ao destino final ou se você precisa retirá-la e despachar de novo.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Essenciais <span class='hl'>com você</span>", "text": "Celular carregado, documentos e cartões de embarque à mão. Se algo der errado, procure logo o balcão da companhia.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Viaje <em style='font-style:italic;color:#A97C45'>sem susto</em>", "text": "A gente escolhe com você os voos e as conexões mais tranquilas.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Voo com <em>conexão?</em>", "text": "5 dicas para não perder<br>o próximo embarque.", "button": "Confira no feed ✈"}
+]}

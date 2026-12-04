@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Viagem <em>com os avós</em>", "subtitle": "5 dicas para todo mundo<br>aproveitar com conforto."},
+ {"kind": "tip", "n": "1", "title": "Ritmo <span class='hl'>mais leve</span>", "text": "Menos passeios por dia e pausas para descansar. Um roteiro sem correria é melhor para todas as idades.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Assistência no aeroporto", "text": "Se precisar de cadeira de rodas ou outro apoio, peça à companhia aérea com antecedência, de preferência na compra da passagem.", "page": "02 / 05", "extra": "pessoas com 60 anos ou mais têm direito a atendimento prioritário."},
+ {"kind": "tip", "n": "3", "title": "Remédios <span class='hl'>na mão</span>", "text": "Leve os remédios na bagagem de mão, com a receita, em quantidade suficiente para a viagem toda e alguns dias a mais.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Hotel bem escolhido", "text": "Elevador, poucos degraus, banheiro com apoio e uma boa localização fazem diferença no dia a dia da viagem.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Seguro <span class='hl'>viagem</span>", "text": "As regras e coberturas podem mudar conforme a idade. Confira antes de contratar para escolher o plano certo.", "page": "05 / 05"},
+ {"kind": "cta", "title": "A família toda <em style='font-style:italic;color:#A97C45'>junta</em>", "text": "A gente monta um roteiro confortável para todas as idades.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Viagem <em>com os avós?</em>", "text": "5 dicas para todo mundo<br>aproveitar com conforto.", "button": "Confira no feed ✈"}
+]}

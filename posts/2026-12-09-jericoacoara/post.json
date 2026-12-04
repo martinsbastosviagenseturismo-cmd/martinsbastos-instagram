@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Jericoacoara (CE)", "title": "Jericoacoara:<br><em>5 motivos</em> para ir", "size": 88, "subtitle": "Dunas, lagoas e o pôr do sol<br>mais aplaudido do Ceará."},
+ {"kind": "tip", "n": "1", "title": "Pôr do sol <span class='hl'>na duna</span>", "text": "No fim da tarde, todo mundo sobe a Duna do Pôr do Sol para ver o sol se pôr no mar. Tem até aplauso no final.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Lagoas de água doce", "text": "A Lagoa do Paraíso e a Lagoa Azul têm água clara e redes dentro d'água. Programa para o dia todo.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Pedra <span class='hl'>Furada</span>", "text": "O cartão-postal de Jeri, um arco de pedra à beira-mar. Dá para ir caminhando pela praia ou de buggy.", "page": "03 / 05", "extra": "confira a maré: o acesso pela praia é mais fácil com a maré baixa."},
+ {"kind": "tip", "n": "4", "title": "Vila de areia", "text": "As ruas da vila são de areia, sem asfalto. À noite, restaurantes e barzinhos deixam tudo com clima de festa.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Passeio de <span class='hl'>buggy</span>", "text": "Os roteiros a leste e a oeste da vila passam por dunas, lagoas e praias. É o jeito mais divertido de explorar a região.", "page": "05 / 05", "extra": "visitantes pagam uma taxa de turismo para entrar em Jeri. Já inclua no orçamento."},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Jeri?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Jericoacoara <em>te espera</em>", "text": "5 motivos para colocar Jeri<br>na sua lista.", "button": "Confira no feed ✈"}
+]}
