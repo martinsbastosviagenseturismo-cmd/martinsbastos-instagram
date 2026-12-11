@@ -1,0 +1,11 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Viajar com crianças", "title": "Bagagem de mão <em>das crianças</em>", "size": 84, "subtitle": "6 itens que salvam<br>qualquer viagem."},
+ {"kind": "tip", "n": "1", "title": "Documento <span class='hl'>à mão</span>", "text": "O documento da criança (e autorização de viagem, se for o caso) fica com você, nunca na mala despachada.", "page": "01 / 06"},
+ {"kind": "tip", "n": "2", "title": "Lanchinhos", "text": "Biscoito, fruta, um lanche que a criança já conhece. Fome no meio do voo ou da estrada é choro garantido.", "page": "02 / 06"},
+ {"kind": "tip", "n": "3", "title": "Troca de <span class='hl'>roupa</span>", "text": "Um conjunto extra para a criança e uma camiseta para você. Suco derramado acontece nas melhores famílias.", "page": "03 / 06"},
+ {"kind": "tip", "n": "4", "title": "Remédios de uso diário", "text": "Se a criança toma algum remédio, leve na bagagem de mão, com a receita, em quantidade para a viagem toda.", "page": "04 / 06"},
+ {"kind": "tip", "n": "5", "title": "Diversão <span class='hl'>e fone</span>", "text": "Livrinho, caderno de colorir, tablet carregado com desenhos baixados e um fone infantil para não incomodar ninguém.", "page": "05 / 06"},
+ {"kind": "tip", "n": "6", "title": "Casaquinho", "text": "Avião e ônibus costumam ser bem gelados, mesmo quando o destino é de calor. Um agasalho leve resolve.", "page": "06 / 06"},
+ {"kind": "cta", "title": "Férias em <em style='font-style:italic;color:#A97C45'>família</em>", "text": "A gente monta a viagem pensando no ritmo de todo mundo, inclusive dos pequenos.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Viajar <em>com crianças?</em>", "text": "6 itens para a bagagem<br>de mão dos pequenos.", "button": "Confira no feed ✈"}
+]}

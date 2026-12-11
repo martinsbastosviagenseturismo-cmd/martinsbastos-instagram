@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Santiago (Chile)", "title": "Santiago:<br><em>5 experiências</em>", "size": 88, "subtitle": "Cordilheira, vinhos e cidades<br>coloridas ali pertinho."},
+ {"kind": "tip", "n": "1", "title": "Cerro <span class='hl'>San Cristóbal</span>", "text": "Suba de funicular até o alto do morro para ver Santiago inteira com a Cordilheira dos Andes ao fundo.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Vinícolas", "text": "Várias vinícolas ficam a pouca distância da cidade e oferecem visitas guiadas com degustação.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "<span class='hl'>Valparaíso</span> e Viña", "text": "Um passeio de um dia até o litoral: os morros coloridos de Valparaíso e a orla de Viña del Mar.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Cajón del Maipo", "text": "Um vale entre montanhas, rios e paisagens de tirar o fôlego, a poucas horas de Santiago.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Neve <span class='hl'>no inverno</span>", "text": "No inverno chileno, no meio do ano, as estações de esqui perto de Santiago atraem quem quer ver e brincar na neve.", "page": "05 / 05", "extra": "a temporada de neve depende do clima de cada ano. A gente ajuda a escolher a melhor época."},
+ {"kind": "cta", "title": "Bora para o <em style='font-style:italic;color:#A97C45'>Chile?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Santiago <em>do Chile</em>", "text": "5 experiências para a sua<br>primeira vez nos Andes.", "button": "Confira no feed ✈"}
+]}

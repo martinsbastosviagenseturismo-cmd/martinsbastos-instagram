@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Por dentro da agência", "title": "Como pedir <em>seu orçamento</em>", "size": 88, "subtitle": "5 informações que ajudam a gente<br>a montar a viagem certa."},
+ {"kind": "tip", "n": "1", "title": "Para <span class='hl'>onde?</span>", "text": "Já tem um destino em mente? Ótimo. Ainda não sabe? Conta se prefere praia, serra, cidade ou exterior que a gente sugere.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Quando?", "text": "As datas ou o período que você pode viajar. Se houver flexibilidade, fala também: isso pode abrir mais opções.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Quem <span class='hl'>vai junto?</span>", "text": "Quantos adultos e quantas crianças, com a idade de cada uma. Isso muda tarifa, quarto e até o tipo de passeio.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "De onde sai?", "text": "Saindo do Rio, de Cabo Frio ou de outra cidade? Avião, ônibus ou carro? A gente pensa no trajeto completo.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Seu <span class='hl'>estilo</span>", "text": "Resort com tudo incluído, pousada charmosa, muito passeio ou descanso total? E um valor aproximado para investir.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Manda pra <em style='font-style:italic;color:#A97C45'>gente</em>", "text": "Com essas informações, a gente monta uma proposta pensada para você.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Como pedir <em>seu orçamento</em>", "text": "5 informações que ajudam<br>a montar a viagem certa.", "button": "Confira no feed ✈"}
+]}

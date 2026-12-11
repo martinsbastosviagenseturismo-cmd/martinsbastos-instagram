@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Antes de <em>sair de casa</em>", "size": 88, "subtitle": "5 coisas para conferir<br>antes de viajar nas festas."},
+ {"kind": "tip", "n": "1", "title": "Documentos <span class='hl'>conferidos</span>", "text": "Veja se RG ou passaporte estão em bom estado e dentro da validade, inclusive os das crianças.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Reservas na mão", "text": "Passagens, voucher do hotel e dos passeios salvos no celular e, se possível, impressos.", "page": "02 / 05", "extra": "confirme os horários do voo na véspera, pelo app ou site da companhia."},
+ {"kind": "tip", "n": "3", "title": "Casa <span class='hl'>em ordem</span>", "text": "Tire aparelhos da tomada, feche o registro de gás e de água e confira janelas e portas.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Alguém de confiança", "text": "Peça a um vizinho ou parente para recolher correspondências e dar uma olhada na casa de vez em quando.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Celular <span class='hl'>pronto</span>", "text": "Bateria carregada, carregador portátil na bolsa e os contatos importantes salvos, incluindo o da agência.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Boa <em style='font-style:italic;color:#A97C45'>viagem!</em>", "text": "E se precisar de qualquer coisa, a gente está a uma mensagem de distância.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Antes de <em>sair de casa</em>", "text": "5 coisas para conferir<br>antes de viajar.", "button": "Confira no feed ✈"}
+]}
