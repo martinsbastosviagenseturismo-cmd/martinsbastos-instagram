@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Lençóis Maranhenses (MA)", "title": "Lençóis:<br><em>5 experiências</em>", "size": 88, "subtitle": "Dunas brancas e lagoas azuis<br>a perder de vista."},
+ {"kind": "tip", "n": "1", "title": "Lagoa <span class='hl'>Azul</span>", "text": "Saindo de Barreirinhas, o passeio de 4x4 atravessa as dunas até uma das lagoas mais famosas do parque.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Lagoa Bonita", "text": "A subida pela duna é puxada, mas a vista lá de cima, com lagoas para todos os lados, compensa cada passo.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Rio <span class='hl'>Preguiças</span>", "text": "De barco pelo rio, com paradas em Vassouras, no farol de Mandacaru e em Caburé, entre o rio e o mar.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Atins", "text": "Uma vila rústica e tranquila, onde o rio encontra o mar. Muito procurada por quem pratica kitesurf.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Sobrevoo <span class='hl'>panorâmico</span>", "text": "Ver os Lençóis do alto é outra experiência: as dunas e lagoas formam um desenho impressionante.", "page": "05 / 05", "extra": "as lagoas costumam estar mais cheias no meio do ano, depois da época de chuvas. A gente ajuda a escolher a data."},
+ {"kind": "cta", "title": "Bora para os <em style='font-style:italic;color:#A97C45'>Lençóis?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Lençóis <em>Maranhenses</em>", "text": "5 experiências entre<br>dunas e lagoas.", "button": "Confira no feed ✈"}
+]}

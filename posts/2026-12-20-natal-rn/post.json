@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Natal (RN)", "title": "Natal:<br><em>5 passeios</em>", "size": 88, "subtitle": "Dunas, piscinas naturais e praias<br>de água morna no Nordeste."},
+ {"kind": "tip", "n": "1", "title": "Dunas de <span class='hl'>Genipabu</span>", "text": "O passeio de buggy pelas dunas é o mais famoso da região. Dá para escolher “com emoção” ou “sem emoção”.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Praia da Pipa", "text": "Falésias, mar verdinho e uma vila animada, com pousadas, restaurantes e lojinhas. Vale reservar pelo menos um dia inteiro.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Parrachos de <span class='hl'>Maracajaú</span>", "text": "Piscinas naturais em alto-mar, com águas claras para nadar e fazer snorkel entre os peixinhos.", "page": "03 / 05", "extra": "o passeio depende da maré baixa. A gente ajuda a encaixar no dia certo do roteiro."},
+ {"kind": "tip", "n": "4", "title": "Maior Cajueiro <span class='hl'>do Mundo</span>", "text": "Em Pirangi do Norte, um único cajueiro se espalha tanto que parece uma floresta. As crianças adoram.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Forte dos Reis Magos", "text": "A fortaleza histórica na foz do Rio Potengi é um dos cartões-postais da cidade, com vista para a ponte e o mar.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Natal?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Natal <em>em Natal?</em>", "text": "5 passeios na capital<br>potiguar.", "button": "Confira no feed ✈"}
+]}

@@ -1,0 +1,4 @@
+{"slides":[
+ {"kind": "single", "kicker": "Enquete de sábado", "title": "Na hora da mala,<br><em>você é...</em>", "size": 84, "options": ["<b>A</b> &nbsp;📝 Faz lista com uma semana de antecedência", "<b>B</b> &nbsp;⏰ Arruma tudo na véspera, correndo", "<b>C</b> &nbsp;🧳 Leva a casa inteira, “vai que precisa”", "<b>D</b> &nbsp;🙈 Sempre esquece alguma coisa"], "footer": "Comenta a sua letra 👇"},
+ {"kind": "story", "kicker": "Enquete no feed", "title": "Na hora da mala,<br><em>você é...</em>", "text": "Da lista organizada<br>à mala de véspera.", "button": "Responde no feed ✈"}
+]}

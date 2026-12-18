@@ -1,0 +1,11 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Planeje 2027", "title": "Os feriadões <em>de 2027</em>", "size": 88, "subtitle": "Separe o calendário e já marque<br>as próximas viagens."},
+ {"kind": "tip", "n": "1", "title": "Ano-Novo", "text": "1º de janeiro cai numa <b>sexta-feira</b>: o ano já começa com um fim de semana prolongado.", "page": "01 / 06"},
+ {"kind": "tip", "n": "2", "title": "<span class='hl'>Carnaval</span>", "text": "<b>8 e 9 de fevereiro</b> (segunda e terça). No estado do Rio, a terça de Carnaval é feriado estadual.", "page": "02 / 06", "extra": "Carnaval não é feriado nacional: confira a regra da sua cidade e do seu trabalho."},
+ {"kind": "tip", "n": "3", "title": "Semana Santa", "text": "A Sexta-feira da Paixão é <b>26 de março</b>. Com o domingo de Páscoa, são três dias seguidos.", "page": "03 / 06"},
+ {"kind": "tip", "n": "4", "title": "Tiradentes <span class='hl'>e São Jorge</span>", "text": "Tiradentes cai na <b>quarta, 21/4</b>. No estado do Rio, São Jorge é feriado na <b>sexta, 23/4</b>.", "page": "04 / 06"},
+ {"kind": "tip", "n": "5", "title": "Corpus Christi", "text": "<b>Quinta, 27 de maio</b>. No estado do Rio é feriado estadual. Quem puder emendar a sexta ganha quatro dias.", "page": "05 / 06"},
+ {"kind": "tip", "n": "6", "title": "Segundo <span class='hl'>semestre</span>", "text": "<b>7/9, 12/10 e 2/11</b> caem numa terça, e <b>15/11</b> numa segunda. Bons feriados para uma escapada.", "page": "06 / 06"},
+ {"kind": "cta", "title": "Qual vai ser a <em style='font-style:italic;color:#A97C45'>primeira?</em>", "text": "Feriado é alta procura: quanto antes a gente planejar, mais opções de voo e hospedagem.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Feriadões <em>de 2027</em>", "text": "Salve o calendário e<br>planeje as próximas viagens.", "button": "Confira no feed ✈"}
+]}

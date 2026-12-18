@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Voo atrasado <em>ou cancelado?</em>", "size": 84, "subtitle": "5 coisas para saber<br>antes de embarcar nas festas."},
+ {"kind": "tip", "n": "1", "title": "Acompanhe <span class='hl'>o voo</span>", "text": "Deixe o app da companhia instalado e seus contatos atualizados na reserva: é por ali que chegam os avisos de mudança.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Após 2 horas", "text": "Se o atraso passar de duas horas, a companhia aérea deve oferecer alimentação, com voucher, refeição ou algo equivalente.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Após <span class='hl'>4 horas</span>", "text": "Se precisar passar a noite, a companhia deve oferecer hospedagem e o transporte de ida e volta até ela.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Guarde tudo", "text": "Cartão de embarque, prints dos avisos e os comprovantes de qualquer gasto. Eles ajudam em um pedido de reembolso.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Fale com <span class='hl'>a gente</span>", "text": "Comprou com a agência? Manda mensagem: a gente ajuda a ver as opções de remarcação com a companhia.", "page": "05 / 05", "extra": "a reclamação vai primeiro para os canais da companhia e, se não resolver, para a plataforma da ANAC."},
+ {"kind": "cta", "title": "Boa <em style='font-style:italic;color:#A97C45'>viagem!</em>", "text": "E se o voo mudar, você não está sozinho: a gente está a uma mensagem de distância.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Voo <em>atrasou?</em>", "text": "5 coisas para saber antes<br>de embarcar nas festas.", "button": "Confira no feed ✈"}
+]}

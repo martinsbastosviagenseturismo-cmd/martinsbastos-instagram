@@ -1,0 +1,11 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Viagem <em>de carro</em>", "size": 92, "subtitle": "6 dicas para pegar a estrada<br>com tranquilidade nas férias."},
+ {"kind": "tip", "n": "1", "title": "Revisão <span class='hl'>antes</span>", "text": "Pneus (inclusive o estepe), óleo, freios, luzes e limpador. Melhor resolver na oficina do que no acostamento.", "page": "01 / 06"},
+ {"kind": "tip", "n": "2", "title": "Documentos", "text": "CNH e documento do carro em dia. Os dois podem estar no celular, nos aplicativos oficiais.", "page": "02 / 06"},
+ {"kind": "tip", "n": "3", "title": "Saia <span class='hl'>cedo</span>", "text": "Em feriado e férias, a estrada enche. Sair bem cedo ou fora do horário de pico poupa horas de trânsito.", "page": "03 / 06"},
+ {"kind": "tip", "n": "4", "title": "Pausas no caminho", "text": "Pare de tempos em tempos para esticar as pernas, ir ao banheiro e descansar. Cansaço ao volante é perigoso.", "page": "04 / 06"},
+ {"kind": "tip", "n": "5", "title": "Crianças <span class='hl'>seguras</span>", "text": "No banco de trás, na cadeirinha ou no assento de elevação adequado à idade e ao tamanho, como manda a lei.", "page": "05 / 06"},
+ {"kind": "tip", "n": "6", "title": "Kit de estrada", "text": "Água, lanchinhos, carregador de celular e o mapa baixado para usar offline onde o sinal falha.", "page": "06 / 06"},
+ {"kind": "cta", "title": "Boa <em style='font-style:italic;color:#A97C45'>estrada!</em>", "text": "Vai de carro? A gente reserva a hospedagem e os passeios no destino.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Vai <em>de carro?</em>", "text": "6 dicas para pegar<br>a estrada nas férias.", "button": "Confira no feed ✈"}
+]}
