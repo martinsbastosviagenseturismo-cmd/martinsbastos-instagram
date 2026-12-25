@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Fotos de viagem<br><em>mais bonitas</em>", "size": 88, "subtitle": "5 dicas simples para voltar<br>com lembranças incríveis."},
+ {"kind": "tip", "n": "1", "title": "A hora <span class='hl'>dourada</span>", "text": "Logo depois do nascer e antes do pôr do sol, a luz é suave e deixa qualquer foto mais bonita.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Gente na cena", "text": "Paisagem é linda, mas são as fotos com quem você ama que viram as suas preferidas.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Repare nos <span class='hl'>detalhes</span>", "text": "O prato do almoço, uma porta colorida, a vista da janela: os detalhes contam a história da viagem.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Backup todo dia", "text": "Libere espaço no celular antes de viajar e salve as fotos na nuvem ao fim de cada dia.", "page": "04 / 05", "extra": "leve um carregador portátil. Bateria acaba justo na melhor vista."},
+ {"kind": "tip", "n": "5", "title": "Guarde o <span class='hl'>celular</span>", "text": "De vez em quando, só olhe. Tem momento que fica melhor guardado na memória.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Agora só falta <em style='font-style:italic;color:#A97C45'>a viagem</em>", "text": "Você cuida das fotos e a gente cuida do roteiro.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Fotos de viagem <em>mais bonitas</em>", "text": "5 dicas simples para<br>as suas próximas férias.", "button": "Confira no feed ✈"}
+]}

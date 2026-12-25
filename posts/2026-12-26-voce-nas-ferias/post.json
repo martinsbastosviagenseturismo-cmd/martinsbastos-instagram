@@ -1,0 +1,4 @@
+{"slides":[
+ {"kind": "single", "kicker": "Enquete de sábado", "title": "Nas férias,<br><em>você é de...</em>", "size": 80, "options": ["<b>A</b> &nbsp;⏰ Acordar cedo e aproveitar tudo", "<b>B</b> &nbsp;😴 Dormir até tarde: férias é férias", "<b>C</b> &nbsp;🗺️ Roteiro cheio, do café ao jantar", "<b>D</b> &nbsp;🌴 Sem roteiro, tudo no improviso"], "footer": "Comenta a sua letra 👇"},
+ {"kind": "story", "kicker": "Enquete no feed", "title": "Nas férias,<br><em>você é de...</em>", "text": "Acordar cedo ou<br>dormir até tarde?", "button": "Responde no feed ✈"}
+]}

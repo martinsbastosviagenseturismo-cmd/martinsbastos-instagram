@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Florianópolis (SC)", "title": "Floripa:<br><em>5 experiências</em>", "size": 88, "subtitle": "Praias para todos os gostos,<br>vilas açorianas e muito verão."},
+ {"kind": "tip", "n": "1", "title": "Lagoa da <span class='hl'>Conceição</span>", "text": "O centrinho é cheio de bares e restaurantes à beira d'água. Pertinho ficam as dunas da Joaquina.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Ilha do Campeche", "text": "Água cristalina e areia branca, com acesso de barco. Um dos passeios mais procurados do verão.", "page": "02 / 05", "extra": "a visitação na ilha é controlada na temporada. Vale reservar o passeio com antecedência."},
+ {"kind": "tip", "n": "3", "title": "Santo Antônio <span class='hl'>de Lisboa</span>", "text": "Vila de colonização açoriana, com casario antigo, ostras frescas e um pôr do sol lindo.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Praias do <span class='hl'>norte</span>", "text": "Jurerê, Canasvieiras e arredores têm mar mais calmo, ótimo para quem viaja com crianças.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Ponte Hercílio Luz", "text": "O cartão-postal da cidade. À noite, iluminada, fica ainda mais bonita para fotos.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Floripa?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Florianópolis", "text": "5 experiências para<br>o seu verão na ilha.", "button": "Confira no feed ✈"}
+]}

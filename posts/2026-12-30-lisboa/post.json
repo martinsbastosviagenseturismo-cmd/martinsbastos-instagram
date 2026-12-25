@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Lisboa (Portugal)", "title": "Lisboa:<br><em>5 experiências</em>", "size": 88, "subtitle": "História, miradouros e pastel de nata<br>numa cidade que fala a nossa língua."},
+ {"kind": "tip", "n": "1", "title": "Belém", "text": "Torre de Belém, Mosteiro dos Jerónimos e os famosos pastéis de Belém, tudo no mesmo passeio.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Alfama e o <span class='hl'>elétrico 28</span>", "text": "Ruelas, roupas no varal e o bondinho amarelo subindo as ladeiras. À noite, vale ouvir um fado.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Sintra", "text": "Palácios de conto de fadas, como o da Pena, num bate-volta de trem a partir de Lisboa.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Cascais <span class='hl'>e Estoril</span>", "text": "O trem segue pela beira-mar até o litoral, com praias, calçadão e restaurantes de frutos do mar.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Miradouros <span class='hl'>ao pôr do sol</span>", "text": "Lisboa é cheia de mirantes. O fim de tarde no alto de uma das colinas é programa obrigatório.", "page": "05 / 05", "extra": "Lisboa combina muito bem com o Porto ou outras cidades da Europa no mesmo roteiro."},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Lisboa?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Lisboa", "text": "5 experiências na cidade<br>das sete colinas.", "button": "Confira no feed ✈"}
+]}
