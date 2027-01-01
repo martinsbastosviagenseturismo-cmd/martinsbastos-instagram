@@ -1,0 +1,11 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Martins Bastos Viagens", "title": "Tem viagem<br><em>para todo mundo</em>", "size": 88, "subtitle": "Para quem a gente monta roteiros<br>(spoiler: para você também)."},
+ {"kind": "tip", "n": "1", "title": "Casais", "text": "Da lua de mel ao fim de semana a dois para comemorar mais um ano juntos.", "page": "01 / 06"},
+ {"kind": "tip", "n": "2", "title": "Famílias <span class='hl'>com crianças</span>", "text": "Hotel com estrutura, voos em bons horários e passeios que agradam de todas as idades.", "page": "02 / 06"},
+ {"kind": "tip", "n": "3", "title": "Viagem <span class='hl'>com os avós</span>", "text": "Ritmo tranquilo, conforto e atenção aos detalhes para a família inteira aproveitar junta.", "page": "03 / 06"},
+ {"kind": "tip", "n": "4", "title": "Grupos <span class='hl'>de amigos</span>", "text": "A turma toda no mesmo roteiro, sem ninguém precisar virar o organizador oficial.", "page": "04 / 06"},
+ {"kind": "tip", "n": "5", "title": "Primeira viagem", "text": "Primeira vez de avião ou primeira internacional? A gente explica cada etapa com calma.", "page": "05 / 06"},
+ {"kind": "tip", "n": "6", "title": "Quem viaja <span class='hl'>sozinho</span>", "text": "Roteiro pensado para você curtir no seu tempo, com segurança e tranquilidade.", "page": "06 / 06"},
+ {"kind": "cta", "title": "E a sua, <em style='font-style:italic;color:#A97C45'>com quem vai ser?</em>", "text": "Conta pra gente quem vai junto que a gente monta a viagem do seu jeito.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Tem viagem<br><em>para todo mundo</em>", "text": "Casal, família, amigos...<br>e você?", "button": "Confira no feed ✈"}
+]}

@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Maceió (AL)", "title": "Maceió:<br><em>5 experiências</em>", "size": 88, "subtitle": "Mar verde-azulado, piscinas naturais<br>e praias para todos os gostos."},
+ {"kind": "tip", "n": "1", "title": "Piscinas naturais <span class='hl'>da Pajuçara</span>", "text": "De jangada, a poucos minutos da orla, você chega a piscinas de água morna e transparente.", "page": "01 / 05", "extra": "o passeio depende da maré baixa. A gente ajuda a encaixar no melhor dia do roteiro."},
+ {"kind": "tip", "n": "2", "title": "Orla de <span class='hl'>Ponta Verde</span>", "text": "Calçadão com coqueiros, quiosques e feirinha de artesanato. Ótima para caminhar no fim da tarde.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Praia do Gunga", "text": "No litoral sul, com coqueiral a perder de vista, falésias coloridas e mar calmo.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Praia do <span class='hl'>Francês</span>", "text": "Em Marechal Deodoro, tem um trecho de mar calminho, protegido por arrecifes, e outro com ondas.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Rota dos <span class='hl'>Milagres</span>", "text": "No litoral norte, São Miguel dos Milagres tem vilas tranquilas, pousadas charmosas e piscinas naturais.", "page": "05 / 05"},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Maceió?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Maceió", "text": "5 experiências no<br>paraíso das águas.", "button": "Confira no feed ✈"}
+]}

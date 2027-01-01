@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Como escolher<br><em>a hospedagem</em>", "size": 88, "subtitle": "5 pontos para conferir antes<br>de fechar o hotel."},
+ {"kind": "tip", "n": "1", "title": "A <span class='hl'>localização</span>", "text": "Perto da praia, do centro ou dos passeios? Economizar no hotel e gastar em transporte nem sempre compensa.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "O que está <span class='hl'>incluído</span>", "text": "Só café da manhã, meia pensão ou all inclusive? Isso muda bastante o custo final da viagem.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "As regras <span class='hl'>da tarifa</span>", "text": "Veja se dá para cancelar ou alterar as datas, e em quais condições, antes de confirmar.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Estrutura para <span class='hl'>o seu perfil</span>", "text": "Viaja com crianças? Procure piscina infantil e recreação. Casal? Talvez um lugar mais tranquilo.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Avaliações <span class='hl'>recentes</span>", "text": "Foque nas opiniões mais novas, principalmente sobre limpeza, atendimento e café da manhã.", "page": "05 / 05", "extra": "conta pra gente o seu estilo de viagem que a gente indica as opções que combinam com você."},
+ {"kind": "cta", "title": "Hotel certo, <em style='font-style:italic;color:#A97C45'>viagem leve</em>", "text": "A gente compara as opções e indica a que mais combina com você.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Como escolher<br><em>a hospedagem</em>", "text": "5 pontos para conferir<br>antes de fechar.", "button": "Confira no feed ✈"}
+]}

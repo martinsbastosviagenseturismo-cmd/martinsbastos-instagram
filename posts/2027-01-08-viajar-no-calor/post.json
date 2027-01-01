@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Dicas de viagem", "title": "Viajar no calor<br><em>sem sufoco</em>", "size": 88, "subtitle": "5 cuidados para aproveitar<br>as férias de verão."},
+ {"kind": "tip", "n": "1", "title": "Água <span class='hl'>sempre por perto</span>", "text": "Leve uma garrafinha para todo passeio e beba água mesmo antes de sentir sede.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Protetor solar", "text": "Passe antes de sair e reaplique ao longo do dia, principalmente depois de entrar no mar ou na piscina.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Fuja do <span class='hl'>sol forte</span>", "text": "Entre 10h e 16h, prefira sombra, museus e passeios cobertos. Praia boa é cedo ou no fim da tarde.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Roupa <span class='hl'>leve</span>", "text": "Tecidos leves e claros, chapéu ou boné e óculos de sol fazem muita diferença no conforto.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Atenção <span class='hl'>redobrada</span>", "text": "Crianças e idosos sentem mais o calor. Pausas, sombra e hidratação extra para eles.", "page": "05 / 05", "extra": "na hora de montar o roteiro, a gente distribui os passeios ao ar livre nos horários mais frescos."},
+ {"kind": "cta", "title": "Verão bom é <em style='font-style:italic;color:#A97C45'>verão leve</em>", "text": "A gente monta o roteiro pensando no seu conforto.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Viajar no calor<br><em>sem sufoco</em>", "text": "5 cuidados para as<br>férias de verão.", "button": "Confira no feed ✈"}
+]}

@@ -1,0 +1,10 @@
+{"slides":[
+ {"kind": "cover", "kicker": "Destino · Cancún (México)", "title": "Cancún:<br><em>5 experiências</em>", "size": 88, "subtitle": "Mar do Caribe, resorts all inclusive<br>e cultura maia."},
+ {"kind": "tip", "n": "1", "title": "Zona <span class='hl'>Hoteleira</span>", "text": "Uma faixa de areia entre o mar do Caribe e a lagoa, cheia de resorts all inclusive de frente para o mar.", "page": "01 / 05"},
+ {"kind": "tip", "n": "2", "title": "Isla Mujeres", "text": "Uma travessia curta de barco leva até a ilha, famosa pela Playa Norte e pelo mar calmo e claro.", "page": "02 / 05"},
+ {"kind": "tip", "n": "3", "title": "Chichén <span class='hl'>Itzá</span>", "text": "A pirâmide de Kukulcán, uma das novas 7 maravilhas do mundo, num dia de passeio a partir de Cancún.", "page": "03 / 05"},
+ {"kind": "tip", "n": "4", "title": "Cenotes", "text": "Piscinas naturais de água doce em cavernas e poços. Nadar em um deles é experiência única.", "page": "04 / 05"},
+ {"kind": "tip", "n": "5", "title": "Tulum <span class='hl'>e Riviera Maya</span>", "text": "Ruínas maias à beira-mar e parques aquáticos e ecológicos pelo caminho.", "page": "05 / 05", "extra": "brasileiros têm regras de entrada específicas para o México. A gente orienta sobre a documentação antes de fechar."},
+ {"kind": "cta", "title": "Bora para <em style='font-style:italic;color:#A97C45'>Cancún?</em>", "text": "A gente organiza aéreo, hospedagem, transfer e passeios.", "button": "Chama no WhatsApp", "contact": "(22) 99883-9397"},
+ {"kind": "story", "kicker": "Novo post", "title": "Cancún", "text": "5 experiências entre<br>o Caribe e os maias.", "button": "Confira no feed ✈"}
+]}

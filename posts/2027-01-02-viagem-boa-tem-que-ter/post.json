@@ -1,0 +1,4 @@
+{"slides":[
+ {"kind": "single", "kicker": "Enquete de sábado", "title": "Viagem boa<br><em>tem que ter...</em>", "size": 80, "options": ["<b>A</b> &nbsp;🏖️ Praia de água cristalina", "<b>B</b> &nbsp;🍽️ Comida boa em todo canto", "<b>C</b> &nbsp;🧭 Passeio e aventura todo dia", "<b>D</b> &nbsp;😌 Descanso total, sem horário"], "footer": "Comenta a sua letra 👇"},
+ {"kind": "story", "kicker": "Enquete no feed", "title": "Viagem boa<br><em>tem que ter...</em>", "text": "Praia, comida, aventura<br>ou descanso?", "button": "Responde no feed ✈"}
+]}
